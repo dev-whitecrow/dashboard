@@ -1,16 +1,16 @@
 {
-    "last_updated": "2026-12-01T12:52:25.844543",
+    "last_updated": "2026-12-02T19:01:35.262051",
     "ab_available": true,
     "totals": {
-        "views": 2,
-        "scroll_25": 1,
-        "scroll_50": 1,
-        "scroll_75": 1,
+        "views": 4,
+        "scroll_25": 2,
+        "scroll_50": 2,
+        "scroll_75": 2,
         "scroll_100": 1,
         "clicks": 0,
         "leads": 0,
-        "time_events": 2,
-        "avg_session_duration_sec": 246
+        "time_events": 4,
+        "avg_session_duration_sec": 143
     },
     "ab_test": {
         "A": {
@@ -24,20 +24,24 @@
             "time_events": 2
         },
         "B": {
-            "views": 0,
+            "views": 2,
             "scroll_25": 0,
             "scroll_50": 0,
             "scroll_75": 0,
             "scroll_100": 0,
             "clicks": 0,
             "leads": 0,
-            "time_events": 0
+            "time_events": 2
         }
     },
     "channels": [
         {
             "source": "remember / promo",
-            "users": 2
+            "users": 3
+        },
+        {
+            "source": "blind / promo",
+            "users": 1
         }
     ]
 }
