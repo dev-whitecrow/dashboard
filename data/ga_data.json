@@ -1,8 +1,8 @@
 {
-    "last_updated": "2026-12-28T03:48:28.545072",
+    "last_updated": "2026-12-29T05:12:53.207082",
     "ab_available": true,
     "totals": {
-        "views": 4,
+        "views": 2,
         "scroll_25": 1,
         "scroll_50": 1,
         "scroll_75": 1,
@@ -10,11 +10,11 @@
         "clicks": 0,
         "leads": 0,
         "time_events": 1,
-        "avg_session_duration_sec": 6
+        "avg_session_duration_sec": 11
     },
     "ab_test": {
         "A": {
-            "views": 2,
+            "views": 1,
             "scroll_25": 0,
             "scroll_50": 0,
             "scroll_75": 0,
@@ -24,7 +24,7 @@
             "time_events": 0
         },
         "B": {
-            "views": 2,
+            "views": 1,
             "scroll_25": 0,
             "scroll_50": 0,
             "scroll_75": 0,
@@ -35,14 +35,6 @@
         }
     },
     "channels": [
-        {
-            "source": "(direct) / (none)",
-            "users": 1
-        },
-        {
-            "source": "eo / newsletter",
-            "users": 1
-        },
         {
             "source": "linkedin / social",
             "users": 1
